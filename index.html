@@ -76,6 +76,13 @@ html #ag-b{background:linear-gradient(90deg,#00a3ff,#1ac8db,#1fff93);color:#0505
 html #ag-p header{background:#0b0e14;border-bottom:2px solid #1ac8db}html #ag-p header b{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:18px}
 html #ag-p header button.on{background:linear-gradient(90deg,#00a3ff,#1fff93);border-color:transparent;color:#050505}
 html .ag-u{background:#1ac8db;color:#050505}html #ag-p form button{background:linear-gradient(90deg,#00a3ff,#1ac8db,#1fff93);color:#050505}
+html #ag-b{display:flex;align-items:center;gap:10px;padding:6px 18px 6px 6px}
+html #ag-b::before{content:"";width:44px;height:44px;border-radius:50%;flex:none;background:#050505 url(https://ehzxnnxyliapvcvzzmyp.supabase.co/storage/v1/object/public/customer-sites/commanding-the-grid/photos/aria-face.png) center/cover;border:2px solid #050505}
+html[lang="es"] #ag-b::before{background-image:url(https://ehzxnnxyliapvcvzzmyp.supabase.co/storage/v1/object/public/customer-sites/commanding-the-grid/photos/angela-face.png)}
+html #ag-p header b{display:flex;align-items:center;gap:10px}
+html #ag-p header b::before{content:"";width:36px;height:36px;border-radius:50%;flex:none;background:#050505 url(https://ehzxnnxyliapvcvzzmyp.supabase.co/storage/v1/object/public/customer-sites/commanding-the-grid/photos/aria-face.png) center/cover;border:2px solid #1ac8db}
+html[lang="es"] #ag-p header b::before{background-image:url(https://ehzxnnxyliapvcvzzmyp.supabase.co/storage/v1/object/public/customer-sites/commanding-the-grid/photos/angela-face.png)}
+html #ag-p header button.ctg-snd{font-size:15px;padding:2px 8px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head><body>
@@ -148,4 +155,24 @@ setLang(start,false);
 </script>
 
 <script src="https://ehzxnnxyliapvcvzzmyp.supabase.co/functions/v1/agenarys-site-chat?widget=1&amp;site=60491c76-b464-4f14-b34e-a355a03a6f0c" defer></script>
+<script>
+/* Aria and Angela read their replies out loud with the free voice built into the visitor's browser. */
+(function(){
+if(!('speechSynthesis' in window))return;
+var on=true;try{on=localStorage.getItem('ctg-voice')!=='0'}catch(e){}
+function pick(l){var vs=speechSynthesis.getVoices();var want=l==='es'?/^es/i:/^en/i;var c=vs.filter(function(v){return want.test(v.lang)});
+var fav=l==='es'?/(Paloma|Dalia|Elvira|Helena|Sabina|Paulina|Monica|Mónica|Google español de Estados Unidos|Google español)/i:/(Aria|Jenny|Samantha|Zira|Google US English)/i;
+return c.filter(function(v){return fav.test(v.name)})[0]||c.filter(function(v){return /US|MX|419/.test(v.lang)})[0]||c[0]||null}
+function lang(){return document.documentElement.lang==='es'?'es':'en'}
+function say(t){if(!on||!t)return;try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t.replace(/https?:\/\/\S+/g,lang()==='es'?'el enlace':'the link'));var l=lang();u.lang=l==='es'?'es-US':'en-US';var v=pick(l);if(v)u.voice=v;u.rate=1;speechSynthesis.speak(u)}catch(e){}}
+function label(b){b.textContent=on?'\uD83D\uDD0A':'\uD83D\uDD07';var es=lang()==='es';b.setAttribute('aria-label',es?(on?'Silenciar voz':'Escuchar respuestas'):(on?'Mute voice':'Hear replies out loud'));b.title=b.getAttribute('aria-label')}
+function hook(){var p=document.getElementById('ag-p'),l=document.getElementById('ag-l');if(!p||!l)return false;
+var hd=p.querySelector('header'),x=hd.querySelector('.ag-x');var b=document.createElement('button');b.type='button';b.className='ctg-snd';hd.insertBefore(b,x);label(b);
+b.onclick=function(){on=!on;try{localStorage.setItem('ctg-voice',on?'1':'0')}catch(e){}label(b);if(!on)speechSynthesis.cancel();else{var a=l.querySelectorAll('.ag-a:not(.ag-t)');if(a.length)say(a[a.length-1].textContent)}};
+new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType===1&&n.classList.contains('ag-a')&&!n.classList.contains('ag-t'))say(n.textContent)})});label(b)}).observe(l,{childList:true});
+new MutationObserver(function(){label(b)}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+x.addEventListener('click',function(){speechSynthesis.cancel()});return true}
+speechSynthesis.getVoices();var n=0,t=setInterval(function(){if(hook()||++n>60)clearInterval(t)},500);
+})();
+</script>
 </body></html>
