@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Official merch from the Commanding the Grid show with Raven and Amara: hoodies, tees, mugs, phone cases, bottles and pet gear. Printed fresh when you order.">
-<meta property="og:title" content="Commanding the Grid Merch Store"><meta property="og:description" content="Official show merch with Raven, Amara, Max and Gigi."><meta property="og:image" content="https://ehzxnnxyliapvcvzzmyp.supabase.co/storage/v1/object/public/customer-sites/commanding-the-grid/photos/10-a.jpg">
+<meta property="og:title" content="Commanding the Grid Merch Store"><meta property="og:description" content="Official show merch with Raven, Amara, Max and Gigi."><meta property="og:image" content="https://ehzxnnxyliapvcvzzmyp.supabase.co/storage/v1/object/public/customer-sites/commanding-the-grid/photos/hero-en.jpg">
 <style>*{box-sizing:border-box}html,body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Commanding the Grid Merch Store</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;700&family=Abhaya+Libre:wght@400;600&family=Cormorant+Garamond:wght@500;600&display=swap">
@@ -21,7 +21,8 @@ header .in{display:flex;justify-content:space-between;align-items:center;padding
 .lang button{font-family:var(--body);font-size:.85rem;font-weight:700;padding:7px 14px;border:0;background:transparent;color:var(--muted);cursor:pointer}.lang button[aria-pressed="true"]{background:var(--grad);color:var(--on-accent)}.lang button:focus-visible{outline:2px solid var(--a2);outline-offset:2px}
 .hl{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:flex-end}
 .hero{background:radial-gradient(70% 60% at 80% 0%,rgba(203,108,230,.16),transparent 60%),radial-gradient(60% 50% at 50% 100%,rgba(31,255,147,.10),transparent 70%),linear-gradient(180deg,#071018,#050505);border-bottom:1px solid var(--border)}
-.hero .in{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:center;padding-block:64px}
+.hero .in{display:flex;flex-direction:column;align-items:center;gap:30px;padding-block:28px 60px;text-align:center}
+.hero .txt{max-width:760px}.hero .lead{margin-inline:auto}.hero .btns{justify-content:center}
 .pill{display:inline-block;background:var(--grad);color:var(--on-accent);font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
 h1{font-family:var(--head);font-weight:400;font-size:clamp(2.3rem,5vw,3.8rem);line-height:1.05;margin:16px 0 14px;text-wrap:balance}
 .gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -29,8 +30,8 @@ h1{font-family:var(--head);font-weight:400;font-size:clamp(2.3rem,5vw,3.8rem);li
 .btns{display:flex;gap:12px;flex-wrap:wrap}
 .btn{display:inline-block;font-weight:700;padding:12px 22px;border-radius:10px;background:var(--grad);color:var(--on-accent);box-shadow:0 0 24px rgba(26,200,219,.35)}
 .btn.ghost{background:transparent;color:var(--text);border:1px solid var(--pink-1);box-shadow:none}
-.heroimg{border-radius:16px;overflow:hidden;border:1px solid var(--border-strong);aspect-ratio:4/3;max-width:100%}
-.heroimg img{width:100%;height:100%;object-fit:cover;object-position:center 15%;display:block}
+.heroimg{border-radius:18px;overflow:hidden;border:1px solid var(--border-strong);aspect-ratio:1672/941;width:100%;box-shadow:0 0 40px rgba(203,108,230,.18)}
+.heroimg img{width:100%;height:100%;object-fit:cover;display:block}
 section.band{padding-block:64px;border-bottom:1px solid var(--border)}
 section.alt{background:var(--bg-2)}
 .eyebrow{color:var(--pink);font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;text-align:center;margin:0}
@@ -68,7 +69,7 @@ h2{font-family:var(--head);font-weight:400;font-size:clamp(1.8rem,3.6vw,2.6rem);
 .cta{text-align:center;background:radial-gradient(50% 70% at 50% 100%,rgba(26,200,219,.16),transparent 70%)}
 footer{padding-block:34px;text-align:center;color:var(--muted);font-size:.9rem}
 footer .brand{display:block;margin-bottom:6px}
-@media (max-width:860px){.hero .in{grid-template-columns:1fr;padding-block:44px}.why{grid-template-columns:1fr 1fr}}
+@media (max-width:860px){.hero .in{padding-block:16px 44px;gap:22px}.why{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.why{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -76,11 +77,12 @@ footer .brand{display:block;margin-bottom:6px}
 
 <header class="g"><div class="in"><span class="brand">Commanding the Grid</span><div class="hl"><div class="lang" role="group" aria-label="Language / Idioma"><button type="button" data-lang="en" aria-pressed="true">English</button><button type="button" data-lang="es" aria-pressed="false">Español</button></div><a href="https://commandingthegrid.com" style="font-family:var(--menu);font-size:1.05rem;color:var(--text)">commandingthegrid.com</a></div></div></header>
 <section class="hero g"><div class="in">
-<div><span class="pill" data-i="pill">Official show merch</span>
+<div class="heroimg"><img id="heroimg" src="https://ehzxnnxyliapvcvzzmyp.supabase.co/storage/v1/object/public/customer-sites/commanding-the-grid/photos/hero-en.jpg" alt="Raven and Amara with Max and Gigi in Commanding the Grid shirts"></div>
+<div class="txt"><span class="pill" data-i="pill">Official show merch</span>
 <h1 data-i="h1">Wear <span class="gt">the grid</span>. Support the show.</h1>
 <p class="lead" data-i="lead">Official merch from the Commanding the Grid show, with Raven and Amara. Hoodies, tees, mugs, phone cases, bottles and pet gear with Max and Gigi. Every piece is printed fresh when you order it.</p>
 <div class="btns"><a class="btn" href="#shop" data-i="shopc">Shop the collection</a><a class="btn ghost" href="https://commanding-the-grid.printify.me" target="_blank" rel="noopener" data-i="visit">Visit the store</a></div></div>
-<div class="heroimg"><img id="heroimg" src="https://ehzxnnxyliapvcvzzmyp.supabase.co/storage/v1/object/public/customer-sites/commanding-the-grid/photos/10-a.jpg" alt="Raven and Amara wearing Commanding the Grid hoodies"></div>
+
 </div></section>
 <section class="band g" id="shop"><div class="in">
 <p class="eyebrow" data-i="e1">The collection</p><h2 data-i="h2a">Official merch</h2>
@@ -114,9 +116,9 @@ const PH='https://ehzxnnxyliapvcvzzmyp.supabase.co/storage/v1/object/public/cust
 const g=document.getElementById('grid');
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const TX={en:{pill:'Official show merch',h1:'Wear <span class="gt">the grid</span>. Support the show.',lead:'Official merch from the Commanding the Grid show, with Raven and Amara. Hoodies, tees, mugs, phone cases, bottles and pet gear with Max and Gigi. Every piece is printed fresh when you order it.',shopc:'Shop the collection',visit:'Visit the store',e1:'The collection',h2a:'Official merch',s1:'Everything here comes from the show itself. Raven, Amara, Max and Gigi model every piece.',e2:'Why it matters',h2b:'Made by the show, for its people',s2:'What you get when you shop here.',w1h:'Original art',w1p:"Designs from the show you can't get anywhere else.",w2h:'English and Spanish',w2p:'Tap Español at the top to see our Spanish line from the sister show, Dominando la Red.',w3h:'Printed fresh',w3p:'Every piece is made when you order it.',w4h:'Secure checkout',w4p:"You pay through the show's own store link.",e3:'Good to know',h2c:'Questions',s3:'Quick answers before you order.',q1:'How do I buy?',a1:'Tap Buy on any item to go to our store and pick your size and color.',q2:'Who makes and ships it?',a2:'Every item is printed when you order it and shipped by our print partner, Printify.',q3:'What does shipping cost?',a3:'Prices are in US dollars. Shipping is added at checkout.',q4:'I have a question about my order.',a4:'Ask our Concierge on this page.',h2d:'Ready to wear the grid?',s4:"Pick your pieces and check out through the show's secure store.",shops:'Shop the store',
- all:'All',hoodies:'Hoodies',tees:'Tees',mugs:'Mugs & bottles',pets:'Pets',more:'Phone cases',buy:'Buy',from:'from ',alt:' modeled by the show characters',soon:'New model photo coming',photo:'Photo',title:'Commanding the Grid Merch Store',hero:'10-a.jpg',heroAlt:'Raven and Amara wearing Commanding the Grid hoodies',types:'Product type'},
+ all:'All',hoodies:'Hoodies',tees:'Tees',mugs:'Mugs & bottles',pets:'Pets',more:'Phone cases',buy:'Buy',from:'from ',alt:' modeled by the show characters',soon:'New model photo coming',photo:'Photo',title:'Commanding the Grid Merch Store',hero:'hero-en.jpg',heroAlt:'Raven and Amara with Max and Gigi in Commanding the Grid shirts',types:'Product type'},
 es:{pill:'Mercancía oficial del programa',h1:'Viste <span class="gt">la Red</span>. Apoya el programa.',lead:'Mercancía oficial de Dominando la Red, el programa en español de Commanding the Grid, con Raven y Amara. Sudaderas, camisetas, tazas, fundas, botellas y cosas para mascotas con Max y Gigi. Cada pieza se imprime cuando la pides.',shopc:'Ver la colección',visit:'Visitar la tienda',e1:'La colección',h2a:'Mercancía en español',s1:'Todo viene del programa. Raven, Amara, Max y Gigi modelan cada pieza.',e2:'Por qué importa',h2b:'Hecho por el programa, para su gente',s2:'Lo que recibes cuando compras aquí.',w1h:'Arte original',w1p:'Diseños del programa que no encuentras en ningún otro lugar.',w2h:'Español e inglés',w2p:'Toca English arriba para ver la línea en inglés de Commanding the Grid.',w3h:'Hecho al momento',w3p:'Cada pieza se hace cuando la pides.',w4h:'Pago seguro',w4p:'Pagas en la tienda oficial del programa.',e3:'Bueno saber',h2c:'Preguntas',s3:'Respuestas rápidas antes de pedir.',q1:'¿Cómo compro?',a1:'Toca Comprar en cualquier producto para ir a la tienda y elegir tu talla y color.',q2:'¿Quién lo hace y lo envía?',a2:'Cada producto se imprime cuando lo pides y lo envía nuestro socio de impresión, Printify.',q3:'¿Cuánto cuesta el envío?',a3:'Los precios están en dólares de EE. UU. El envío se suma al pagar.',q4:'Tengo una pregunta sobre mi pedido.',a4:'Pregúntale a nuestro Concierge en esta página.',h2d:'¿Listo para vestir la Red?',s4:'Elige tus piezas y paga en la tienda segura del programa.',shops:'Ir a la tienda',
- all:'Todo',hoodies:'Sudaderas',tees:'Camisetas',mugs:'Tazas y botellas',pets:'Mascotas',more:'Fundas',buy:'Comprar',from:'desde ',alt:' modelado por los personajes del programa',soon:'Foto nueva en camino',photo:'Foto',title:'Tienda de Dominando la Red',hero:'09-a.jpg',heroAlt:'Raven y Amara con sudaderas de Dominando la Red',types:'Tipo de producto'}};
+ all:'Todo',hoodies:'Sudaderas',tees:'Camisetas',mugs:'Tazas y botellas',pets:'Mascotas',more:'Fundas',buy:'Comprar',from:'desde ',alt:' modelado por los personajes del programa',soon:'Foto nueva en camino',photo:'Foto',title:'Tienda de Dominando la Red',hero:'hero-es.jpg',heroAlt:'Raven y Amara con Max y Gigi en camisetas de Dominando la Red',types:'Tipo de producto'}};
 let lang='en',cat='all';
 function render(){const t=TX[lang],list=rows.filter(r=>r.es===(lang==='es'));
 g.innerHTML=list.map(r=>`<article class="card" data-c="${r.cat}">
